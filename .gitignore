@@ -1,0 +1,21 @@
+# Python Virtual Environment
+.venv/
+venv/
+env/
+
+# Python caching (speeds up execution but not needed on GitHub)
+__pycache__/
+*.pyc
+
+# Heavy Data Files (Important!)
+data/*.csv
+data/*.zip
+
+# Sensitive or OS-specific files
+.env
+.DS_Store
+Thumbs.db
+
+# Large Model files (Optional)
+# If your .joblib files are >100MB, uncomment the line below
+# models/*.joblib
